@@ -14,6 +14,10 @@ https://bigplans.megaplan.ru/freelancers
 
 https://bigplans.megaplan.ru/high-five
 
+https://bigplans.megaplan.ru/venus
+
+https://bigplans.megaplan.ru/no-script
+
 ***
 
 **Проверка текстов (инфо стиль): http://glvrd.ru/**
