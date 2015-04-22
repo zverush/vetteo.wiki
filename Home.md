@@ -1,6 +1,14 @@
 **Метод прогрессивного джипега**
+
 http://ksoftware.livejournal.com/202173.html
 
+***
+
+**Как работать с фрилансерами**
+
+https://bigplans.megaplan.ru/freelancers
+
+***
 
 **Проверка текстов (инфо стиль): http://glvrd.ru/**
 
